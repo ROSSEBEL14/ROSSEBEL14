@@ -1,112 +1,165 @@
-<!-- HEADER -->
 <div align="center">
-  <h1>Hola, soy Rossebel Joel</h1>
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Silkscreen&size=18&pause=1200&color=FDE68A&center=true&vCenter=true&width=580&height=40&lines=Ingenier%C3%ADa+de+Sistemas+%E2%80%A2+Computacionales;Crafting+Backend+%26+Full+Stack;C%C3%B3digo+limpio%2C+bloque+a+bloque" alt="Typing SVG" />
-  </a>
 
-  <p>
-    <a href="https://linkedin.com/in/TU_LINKEDIN" target="_blank">
-      <img src="https://img.shields.io/badge/LinkedIn-1C1917?style=for-the-badge&logo=linkedin&logoColor=FDE68A" alt="LinkedIn" />
-    </a>
-    <a href="mailto:tu.correo@ejemplo.com">
-      <img src="https://img.shields.io/badge/Email-1C1917?style=for-the-badge&logo=gmail&logoColor=4ADE80" alt="Email" />
-    </a>
-  </p>
+<!-- BANNER PRINCIPAL -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1C1917,50:A67C52,100:4ADE80&height=200&section=header&text=Hola,%20soy%20Rossebel%20Joel&fontSize=44&fontColor=FFFFFF&animation=fadeIn&fontAlignY=36&desc=Ingenier%C3%ADa%20de%20Sistemas%20Computacionales&descSize=16&descAlignY=58" alt="Hola, soy Rossebel Joel" />
 
-  <img src="https://komarev.com/ghpvc/?username=ROSSEBEL14&label=VISITAS&color=4ADE80&style=flat-square" alt="Profile views" />
-</div>
+<!-- TEXTO ANIMADO -->
+<a href="https://github.com/ROSSEBEL14">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&pause=1000&color=FDE68A&center=true&vCenter=true&width=600&lines=Estudiante+de+Ingenier%C3%ADa+de+Sistemas+%E2%80%A2+8.%C2%BA+ciclo;Desarrollo+Backend%2C+M%C3%B3vil+%28Flutter%29+y+Full+Stack;Java+%C2%B7+C%23+%C2%B7+Flutter+%C2%B7+Dart+%C2%B7+SQL" alt="Typing SVG" />
+</a>
 
-<br/>
-
-<!-- SOBRE MÍ CON LLAMA FLOTANTE A LA DERECHA -->
-<img align="right" width="200" src="https://github.com/user-attachments/assets/166dd51e-135c-4588-9bf0-39b4bc6795dc" alt="Avatar Llama" />
-
-### Sobre mí
-
-Soy estudiante de **Ingeniería de Sistemas Computacionales** pasando al **8.º ciclo** (`XP: [████████░░] 80%`). Me enfoco en construir software bien estructurado, APIs escalables y soluciones prácticas que resuelvan problemas reales.
-
-- 🎓 **Carrera:** Ingeniería de Sistemas Computacionales — 8.º ciclo
-- 🛠️ **Enfoque:** Desarrollo Backend, Full Stack y Arquitectura de Software
-- 🌱 **Aprendiendo:** Microservicios, Docker, Cloud y buenas prácticas de testing
-- 🚀 **Objetivo:** Aportar en proyectos reales y prácticas preprofesionales
-- 💬 **Pregúntame sobre:** Java, C#, Python, APIs REST, bases de datos y desarrollo web
-
-<br clear="right"/>
-
----
-
-<!-- STACK EN TARJETAS BENTO CON <kbd> -->
-<h3 align="center">Inventario de Tecnologías</h3>
-
-<p align="center">
-  <kbd>
-    <kbd><b>Back-end</b></kbd>
-    <br/><br/>
-    <img width="34px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" title="Java" />
-    <img width="34px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg" title="C#" />
-    <img width="34px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" title="Python" />
-    <img width="34px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" title="Node.js" />
-    <img width="34px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original.svg" title="Spring Boot" />
-  </kbd>
-  &nbsp;
-  <kbd>
-    <kbd><b>Front-end</b></kbd>
-    <br/><br/>
-    <img width="34px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" title="TypeScript" />
-    <img width="34px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" title="JavaScript" />
-    <img width="34px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" title="React" />
-    <img width="34px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" title="Tailwind CSS" />
-  </kbd>
-  <br/><br/>
-  <kbd>
-    <kbd><b>Bases de Datos</b></kbd>
-    <br/><br/>
-    <img width="34px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" title="PostgreSQL" />
-    <img width="34px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" title="MySQL" />
-    <img width="34px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original.svg" title="MongoDB" />
-  </kbd>
-  &nbsp;
-  <kbd>
-    <kbd><b>DevOps & Tools</b></kbd>
-    <br/><br/>
-    <img width="34px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" title="Git" />
-    <img width="34px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" title="Docker" />
-    <img width="34px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" title="Linux" />
-    <img width="34px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postman/postman-original.svg" title="Postman" />
-  </kbd>
+<!-- BADGES DE CONTACTO Y VISITAS -->
+<p>
+  <a href="https://github.com/ROSSEBEL14"><img src="https://img.shields.io/badge/GitHub-ROSSEBEL14-FDE68A?style=for-the-badge&logo=github&logoColor=white&labelColor=161b22" alt="GitHub ROSSEBEL14" /></a>
+  <a href="https://linkedin.com/in/TU_LINKEDIN" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-Conectar-A67C52?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=161b22" alt="LinkedIn" /></a>
+  <a href="mailto:rossebeljoelp@gmail.com"><img src="https://img.shields.io/badge/Email-Contacto-4ADE80?style=for-the-badge&logo=gmail&logoColor=white&labelColor=161b22" alt="Email" /></a>
+  <img src="https://komarev.com/ghpvc/?username=ROSSEBEL14&label=Visitas&color=4ADE80&style=for-the-badge" alt="Visitas al perfil" />
 </p>
 
----
+<!-- TU AVATAR DE LA LLAMA -->
+<img src="https://github.com/user-attachments/assets/166dd51e-135c-4588-9bf0-39b4bc6795dc" width="180" alt="Avatar de Rossebel Joel" />
 
-<!-- SECCIÓN DESPLEGABLE DE PROYECTOS -->
-<details>
-  <summary><b>Ver mis proyectos destacados (clic para desplegar)</b></summary>
-  <br/>
+<p>
+  Soy estudiante de <b>Ingeniería de Sistemas Computacionales</b> pasando al <b>8.º ciclo</b> (<code>XP: [████████░░] 80%</code>).
+  <br />
+  Desarrollo software backend, interfaces web y <b>aplicaciones móviles con Flutter</b>.
+</p>
 
-| Proyecto | Descripción | Stack | Estado |
-| :--- | :--- | :--- | :---: |
-| **[Proyecto 1](https://github.com/ROSSEBEL14/repo-1)** | API REST / Sistema de gestión | `Java` `Spring` `PostgreSQL` | `LIVE` |
-| **[Proyecto 2](https://github.com/ROSSEBEL14/repo-2)** | Aplicación web Full Stack | `React` `Node.js` `Docker` | `WIP` |
-| **[Proyecto 3](https://github.com/ROSSEBEL14/repo-3)** | Proyecto universitario de ingeniería | `C#` `Python` `SQL` | `LAB` |
-
-</details>
-
----
-
-<!-- ESTADÍSTICAS + GUSANO ANIMADO -->
-<h3 align="center">Estadísticas de GitHub</h3>
-
-<div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=ROSSEBEL14&show_icons=true&bg_color=0D1117&title_color=FDE68A&text_color=E5E7EB&icon_color=4ADE80&border_color=A67C52" alt="GitHub Stats" />
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ROSSEBEL14&layout=compact&langs_count=6&bg_color=0D1117&title_color=FDE68A&text_color=E5E7EB&border_color=A67C52" alt="Top Langs" />
-  <br/><br/>
-  <img src="https://github.com/7oSkaaa/7oSkaaa/blob/output/github-contribution-grid-snake.svg?" alt="Snake Game" />
 </div>
 
-<br/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:1C1917,50:A67C52,100:4ADE80&height=2&section=header" alt="" />
 
-<!-- FOOTER -->
+<h2 align="center">
+  <img src="https://emoji.gg/assets/emoji/7279-vibecat.gif" width="26" alt="" />
+  Sobre mí
+</h2>
+
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1C1917,50:A67C52,100:4ADE80&height=90&section=footer" width="100%" />
+
+<p>
+  ¡Hola! Soy <b>Rossebel Joel</b>, estudiante de <b>Ingeniería de Sistemas Computacionales</b> cursando el <b>8.º ciclo</b>.
+  <br />
+  Me apasiona transformar ideas en software funcional: desde aplicaciones de escritorio y APIs en <b>Java</b> y <b>C#</b>,
+  <br />
+  hasta <b>aplicaciones móviles multiplataforma con Flutter</b> y sistemas conectados a bases de datos.
+</p>
+
+<p>
+  Disfruto aprender haciendo, escribir código ordenado y enfrentar retos reales que me ayuden a crecer
+  <br />
+  como desarrollador de software y futuro ingeniero. Actualmente estoy abierto a <b>prácticas preprofesionales</b>
+  <br />
+  y colaboraciones en proyectos interesantes.
+</p>
+
+<br />
+
+<table>
+  <tr>
+    <td align="center" width="230"><b>🌱 Aprendiendo</b><br /><sub>Microservicios, Docker, Cloud y Testing</sub></td>
+    <td align="center" width="230"><b>🛠️ Enfoque</b><br /><sub>Backend (Java / C#), Móvil (Flutter) y Full Stack</sub></td>
+    <td align="center" width="230"><b>🚀 Objetivo</b><br /><sub>Prácticas preprofesionales y proyectos reales</sub></td>
+  </tr>
+</table>
+
+<details>
+  <summary><sub>🦙 Un dato sobre mí</sub></summary>
+  <br />
+  <sub>Construyo software igual que en Minecraft: bloque a bloque, con buena base y sin dejar bugs sueltos.</sub>
+</details>
+
+</div>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:4ADE80,50:A67C52,100:1C1917&height=2&section=header" alt="" />
+
+<h2 align="center">
+  <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif" width="26" alt="" />
+  Stack Tecnológico
+</h2>
+
+<div align="center">
+
+<table>
+  <tr>
+    <td align="center">
+      <sub><b>LENGUAJES, MÓVIL Y FRAMEWORKS</b></sub>
+      <br /><br />
+      <img src="https://skillicons.dev/icons?i=java,cs,flutter,dart,py,js,ts,nodejs,spring,react&theme=dark&perline=10" alt="Java, C#, Flutter, Dart, Python, JavaScript, TypeScript, Node.js, Spring, React" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <sub><b>BASES DE DATOS Y HERRAMIENTAS</b></sub>
+      <br /><br />
+      <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,git,github,docker,linux,vscode,postman&theme=dark&perline=9" alt="PostgreSQL, MySQL, MongoDB, Git, GitHub, Docker, Linux, VS Code, Postman" />
+    </td>
+  </tr>
+</table>
+
+</div>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:1C1917,50:A67C52,100:4ADE80&height=2&section=header" alt="" />
+
+<h2 align="center">
+  <img src="https://i.imgur.com/gkB6265.gif" width="30" alt="" />
+  Proyecto Destacado
+</h2>
+
+<div align="center">
+
+<h3>☕ Trabajos de Java con Interfaces</h3>
+
+<p>
+  Colección de aplicaciones de escritorio desarrolladas en <b>Java</b> con interfaces gráficas,
+  <br />
+  aplicando programación orientada a objetos y lógica estructurada.
+</p>
+
+<table>
+  <tr>
+    <td align="center" width="230"><b>🖥️ Interfaces Gráficas</b><br /><sub>Aplicaciones de escritorio en Java</sub></td>
+    <td align="center" width="230"><b>🧱 POO Aplicada</b><br /><sub>Código modular y orientado a objetos</sub></td>
+    <td align="center" width="230"><b>📱 También en Móvil</b><br /><sub>Experiencia creando apps con Flutter</sub></td>
+  </tr>
+</table>
+
+<a href="https://github.com/ROSSEBEL14/trabajos-de-java-con-interfaces"><img src="https://img.shields.io/badge/Ver%20repositorio-ROSSEBEL14%2Ftrabajos--de--java-FDE68A?style=for-the-badge&logo=github&logoColor=white&labelColor=161b22" alt="Ver repositorio" /></a>
+<img src="https://img.shields.io/github/stars/ROSSEBEL14/trabajos-de-java-con-interfaces?style=for-the-badge&logo=github&logoColor=white&label=Stars&color=A67C52&labelColor=161b22" alt="GitHub stars" />
+<img src="https://img.shields.io/badge/Hecho%20con-Java-4ADE80?style=for-the-badge&logo=openjdk&logoColor=white&labelColor=161b22" alt="Hecho con Java" />
+
+</div>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:4ADE80,50:A67C52,100:1C1917&height=2&section=header" alt="" />
+
+<h2 align="center">
+  <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="30" alt="" />
+  Actividad en GitHub
+</h2>
+
+<div align="center">
+
+<img height="175" src="https://github-readme-stats.vercel.app/api?username=ROSSEBEL14&custom_title=Estad%C3%ADsticas%20de%20GitHub&show_icons=true&hide_rank=true&border_color=A67C52&bg_color=0d1117&title_color=FDE68A&text_color=ffffff&icon_color=4ADE80&ring_color=4ADE80" alt="Estadísticas de GitHub de Rossebel" />
+&nbsp;
+<img height="175" src="https://streak-stats.demolab.com?user=ROSSEBEL14&theme=transparent&border=A67C52&background=0D1117&stroke=4ADE80&ring=FDE68A&fire=4ADE80&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=FDE68A&sideLabels=FDE68A&dates=A67C52" alt="Racha de commits de Rossebel" />
+
+<br /><br />
+
+<img width="92%" src="https://github.com/7oSkaaa/7oSkaaa/blob/output/github-contribution-grid-snake.svg?" alt="Snake animation" />
+
+</div>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:1C1917,50:A67C52,100:4ADE80&height=2&section=header" alt="" />
+
+<div align="center">
+
+<h3>¡Gracias por visitar mi perfil! ✨</h3>
+
+<p>
+  ¿Tienes un proyecto en mente o quieres conectar?
+  <br />
+  Encuéntrame en <a href="https://github.com/ROSSEBEL14">GitHub</a> o escríbeme por <a href="mailto:rossebeljoelp@gmail.com">Email</a>.
+</p>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:4ADE80,50:A67C52,100:1C1917&height=115&section=footer" alt="" />
+
 </div>
